@@ -6,4 +6,4 @@
     KEY.wrl
     ALL.wrl
 
-[全部入りアイコン(ALL.wrl)](https://github.com/shimarisu/vrml/wiki/images/ALL.png)
+[全部入りアイコン(ALL.wrl)](wiki/images/ALL.png)
